@@ -1,0 +1,19 @@
+{
+    "name": "raspberrypi-pico-eth_wiznet_rs Dev Container",
+    "dockerComposeFile": "../.docker/compose.yaml",
+    "service": "raspberrypi-pico-eth_wiznet_rs",
+    "workspaceFolder": "/app",
+    "remoteEnv": {
+        "LOCAL_WORKSPACE_FOLDER": "${localWorkspaceFolder}"
+    },
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "rust-lang.rust-analyzer",
+                "probe-rs.probe-rs-debugger",
+                "tamasfe.even-better-toml",
+                "fill-labs.dependi"
+            ]
+        }
+    }
+}

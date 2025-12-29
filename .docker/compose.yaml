@@ -1,0 +1,12 @@
+services:
+  raspberrypi-pico-eth_wiznet_rs:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: "baker-link-env"
+    container_name: "raspberrypi-pico-eth_wiznet_rs-container"
+    volumes:
+      - "../:/app"
+    working_dir: /app
+    command: /bin/sh
+    tty: true
